@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "2.5.0",
-  "apk": "SweeetSodaScore-2.5.0.apk",
-  "sha256": "295b73509ab01b1d0e7c617d4a0529bde352f4232923700f017a2b3bbc8d1c8e",
-  "size": 736033,
-  "notes": "設定可調整震動強度：弱、中、強。"
+  "versionCode": 9,
+  "versionName": "2.5.1",
+  "apk": "SweeetSodaScore-2.5.1.apk",
+  "sha256": "ad2167967337be289dab5535254ae07b3ab3ecee2cb0157b481eb793f36807d4",
+  "size": 780808,
+  "notes": "換上新的 APP 圖示。"
 }
