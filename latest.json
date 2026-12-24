@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3.0",
-  "apk": "SweeetSodaScore-2.3.0.apk",
-  "sha256": "9de3ac0983e37d9dfa9fd2314f1815f517fbd84ee62c5f0c1dadd527b4c4ca58",
-  "size": 733885,
-  "notes": "設定頁新增版本號與 APP 內更新。"
+  "versionCode": 6,
+  "versionName": "2.3.1",
+  "apk": "SweeetSodaScore-2.3.1.apk",
+  "sha256": "fd6339837dce3d9c2cdd3ce2cdbb067d6483d73b641569a18deb69841837ee9a",
+  "size": 733877,
+  "notes": "測試 APP 內更新，功能沒有變動。"
 }
