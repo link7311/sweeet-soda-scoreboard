@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.6.1",
-  "apk": "SweeetSodaScore-2.6.1.apk",
-  "sha256": "68867cacca7b977f9987087901de3a9a73e2def268132bfaf6d41310ea312842",
-  "size": 784221,
-  "notes": "APP 名稱改為「電子計分板」。"
+  "versionCode": 12,
+  "versionName": "2.6.2",
+  "apk": "SweeetSodaScore-2.6.2.apk",
+  "sha256": "1810c9a01f508fac16e9121ca974ef0d82a848ed4f76910f35411ff4156e38a7",
+  "size": 784198,
+  "notes": "更新配對說明：左邊是綠色配對碼，右邊是頁數。"
 }
