@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "2.6.0",
-  "apk": "SweeetSodaScore-2.6.0.apk",
-  "sha256": "42130ed408943bf4a4e90f6caacecf2a418f5cbb2addeedbcd819db1536f336e",
-  "size": 784224,
-  "notes": "設定頁新增聯絡甜蜜蘇打 Instagram。"
+  "versionCode": 11,
+  "versionName": "2.6.1",
+  "apk": "SweeetSodaScore-2.6.1.apk",
+  "sha256": "68867cacca7b977f9987087901de3a9a73e2def268132bfaf6d41310ea312842",
+  "size": 784221,
+  "notes": "APP 名稱改為「電子計分板」。"
 }
