@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "2.5.1",
-  "apk": "SweeetSodaScore-2.5.1.apk",
-  "sha256": "ad2167967337be289dab5535254ae07b3ab3ecee2cb0157b481eb793f36807d4",
-  "size": 780808,
-  "notes": "換上新的 APP 圖示。"
+  "versionCode": 10,
+  "versionName": "2.6.0",
+  "apk": "SweeetSodaScore-2.6.0.apk",
+  "sha256": "42130ed408943bf4a4e90f6caacecf2a418f5cbb2addeedbcd819db1536f336e",
+  "size": 784224,
+  "notes": "設定頁新增聯絡甜蜜蘇打 Instagram。"
 }
