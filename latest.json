@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "2.4.0",
-  "apk": "SweeetSodaScore-2.4.0.apk",
-  "sha256": "a2b52c760e927babe35a38988394d048da9fb6a153200cd90d84640757736e3d",
-  "size": 733829,
-  "notes": "平手時 LED 兩邊亮上藍下紅；按分數時手機會震動。"
+  "versionCode": 8,
+  "versionName": "2.5.0",
+  "apk": "SweeetSodaScore-2.5.0.apk",
+  "sha256": "295b73509ab01b1d0e7c617d4a0529bde352f4232923700f017a2b3bbc8d1c8e",
+  "size": 736033,
+  "notes": "設定可調整震動強度：弱、中、強。"
 }
