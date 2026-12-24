@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "2.3.1",
-  "apk": "SweeetSodaScore-2.3.1.apk",
-  "sha256": "fd6339837dce3d9c2cdd3ce2cdbb067d6483d73b641569a18deb69841837ee9a",
-  "size": 733877,
-  "notes": "測試 APP 內更新，功能沒有變動。"
+  "versionCode": 7,
+  "versionName": "2.4.0",
+  "apk": "SweeetSodaScore-2.4.0.apk",
+  "sha256": "a2b52c760e927babe35a38988394d048da9fb6a153200cd90d84640757736e3d",
+  "size": 733829,
+  "notes": "平手時 LED 兩邊亮上藍下紅；按分數時手機會震動。"
 }
